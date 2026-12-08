@@ -1,68 +1,259 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Sunnyside agency landing page</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script defer src="index.js"></script>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
-  About
-  Services
-  Projects
-  Contact
+    <title>Frontend Mentor | Sunnyside agency landing page</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__menu">
+        <img
+          src="images/logo.svg"
+          alt="sunnyside"
+          width="124"
+          height="24"
+          class="header__logo"
+        />
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-controls="main-nav"
+          aria-expanded="false"
+        >
+          <span class="sr-only">Menu</span>
+          <img
+            src="images/icon-hamburger.svg"
+            alt=""
+            width="24"
+            height="18"
+            class="menu-toggle__icon"
+          />
+        </button>
+      </div>
+      <nav class="nav" id="main-nav" aria-label="Main">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Services</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Projects</a></li>
+          <li class="nav__item">
+            <a href="#" class="nav__link nav__link--contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <h1 class="header__title">We are creatives</h1>
+      <img
+        src="images/icon-arrow-down.svg"
+        alt=""
+        width="36"
+        height="114"
+        class="header__arrow"
+      />
+    </header>
 
-  We are creatives
+    <main class="main">
+      <div class="feature-image feature-image--egg"></div>
+      <section class="feature">
+        <h2 class="feature__title">Transform your brand</h2>
+        <p class="feature__text">
+          We are a full-service creative agency specializing in helping brands
+          grow fast. Engage your clients through compelling visuals that do most
+          of the marketing for you.
+        </p>
+        <a href="#" class="feature__link feature__link--yellow">Learn more</a>
+      </section>
+      <div class="feature-image feature-image--glass"></div>
+      <section class="feature">
+        <h2 class="feature__title">Stand out to the right audience</h2>
+        <p class="feature__text">
+          Using a collaborative formula of designers, researchers, photographers,
+          videographers, and copywriters, we’ll build and extend your brand in
+          digital places.
+        </p>
+        <a href="#" class="feature__link feature__link--red">Learn more</a>
+      </section>
+      <section class="service service--graphic">
+        <h2 class="service__title">Graphic design</h2>
+        <p class="service__text">
+          Great design makes you memorable. We deliver artwork that underscores
+          your brand message and captures potential clients’ attention.
+        </p>
+      </section>
+      <section class="service service--photography">
+        <h2 class="service__title">Photography</h2>
+        <p class="service__text">
+          Increase your credibility by getting the most stunning, high-quality
+          photos that improve your business image.
+        </p>
+      </section>
+      <section class="testimonials">
+        <h2 class="testimonials__title">Client testimonials</h2>
+        <div class="testimonials__list">
+          <figure class="testimonial">
+            <img
+              src="images/image-emily.jpg"
+              alt=""
+              width="144"
+              height="144"
+              class="testimonial__img"
+            />
+            <blockquote class="testimonial__text">
+              <p>
+                We put our trust in Sunnyside and they delivered, making sure our
+                needs were met and deadlines were always hit.
+              </p>
+            </blockquote>
+            <figcaption class="testimonial__author">
+              <h3 class="testimonial__name">Emily R.</h3>
+              <p class="testimonial__role">Marketing Director</p>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <img
+              src="images/image-thomas.jpg"
+              alt=""
+              width="144"
+              height="144"
+              class="testimonial__img"
+            />
+            <blockquote class="testimonial__text">
+              <p>
+                Sunnyside’s enthusiasm coupled with their keen interest in our
+                brand’s success made it a satisfying and enjoyable experience.
+              </p>
+            </blockquote>
+            <figcaption class="testimonial__author">
+              <h3 class="testimonial__name">Thomas S.</h3>
+              <p class="testimonial__role">Chief Operating Officer</p>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <img
+              src="images/image-jennie.jpg"
+              alt=""
+              width="144"
+              height="144"
+              class="testimonial__img"
+            />
+            <blockquote class="testimonial__text">
+              <p>
+                Incredible end result! Our sales increased over 400% when we
+                worked with Sunnyside. Highly recommended!
+              </p>
+            </blockquote>
+            <figcaption class="testimonial__author">
+              <h3 class="testimonial__name">Jennie F.</h3>
+              <p class="testimonial__role">Business Owner</p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="gallery">
+        <h2 class="sr-only">Gallery</h2>
+        <div class="gallery__item gallery__item--milk"></div>
+        <div class="gallery__item gallery__item--orange"></div>
+        <div class="gallery__item gallery__item--cone"></div>
+        <div class="gallery__item gallery__item--sugar"></div>
+      </section>
+    </main>
 
-  Transform your brand
+    <footer class="footer">
+      <span class="footer__logo" role="img" aria-label="sunnyside"></span>
+      <nav class="footer__nav" aria-label="Footer">
+        <ul class="footer__list">
+          <li class="footer__item">
+            <a href="#" class="footer__link">About</a>
+          </li>
+          <li class="footer__item">
+            <a href="#" class="footer__link">Services</a>
+          </li>
+          <li class="footer__item">
+            <a href="#" class="footer__link">Projects</a>
+          </li>
+        </ul>
+      </nav>
 
-  We are a full-service creative agency specializing in helping brands grow fast. 
-  Engage your clients through compelling visuals that do most of the marketing for you.
-
-  Learn more
-
-  Stand out to the right audience
-
-  Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll build and extend your brand in digital places. 
-
-  Learn more
-
-  Graphic design
-  Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients’ attention.
-
-  Photography
-  Increase your credibility by getting the most stunning, high-quality photos that improve your business image.
-
-  Client testimonials
-
-  We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.
-  Emily R.
-  Marketing Director
-
-  Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and enjoyable experience.
-  Thomas S.
-  Chief Operating Officer
-
-  Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!
-  Jennie F.
-  Business Owner
-
-  About
-  Services
-  Projects
-  Contact
-
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
-</body>
+      <div class="social">
+        <h2 class="sr-only">Contacts</h2>
+        <ul class="social__list">
+          <li class="social__item">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://web.facebook.com/"
+              class="social__link"
+              ><img
+                src="images/icon-facebook.svg"
+                alt="Facebook"
+                width="20"
+                height="20"
+                class="social__icon"
+            /></a>
+          </li>
+          <li class="social__item">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://www.instagram.com/"
+              class="social__link"
+              ><img
+                src="images/icon-instagram.svg"
+                alt="Instagram"
+                width="20"
+                height="20"
+                class="social__icon"
+            /></a>
+          </li>
+          <li class="social__item">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://x.com/"
+              class="social__link"
+              ><img
+                src="images/icon-twitter.svg"
+                alt="Twitter"
+                width="20"
+                height="20"
+                class="social__icon"
+            /></a>
+          </li>
+          <li class="social__item">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://br.pinterest.com/"
+              class="social__link"
+              ><img
+                src="images/icon-pinterest.svg"
+                alt="Pinterest"
+                width="20"
+                height="20"
+                class="social__icon"
+            /></a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
 </html>
