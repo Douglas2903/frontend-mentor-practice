@@ -1,0 +1,257 @@
+@charset "utf-8";
+
+*,
+::after,
+::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-primary: hsl(238, 63%, 64%);
+  --linear-gradient: linear-gradient(
+    135deg,
+    hsl(237, 73%, 79%),
+    var(--color-primary)
+  );
+  --blue-50: hsl(240, 78%, 98%);
+  --gray-650: hsl(233, 13%, 49%);
+  --gray-700: hsl(232, 13%, 33%);
+  --font-size: 0.9375rem;
+}
+
+body {
+  background-color: var(--blue-50);
+  background-image: url(images/bg-top.svg);
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: 40%;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: var(--font-size);
+}
+
+.main {
+  padding: 3rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.header__title,
+.card__title,
+.card__prices {
+  color: var(--gray-700);
+}
+
+.header__options {
+  color: var(--gray-650);
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.header__input {
+  appearance: none;
+  background-image: var(--linear-gradient);
+  border-radius: 3rem;
+  cursor: pointer;
+  height: 2rem;
+  width: 3.5rem;
+  position: relative;
+}
+
+.header__input:hover {
+  opacity: 0.5;
+}
+
+.header__input::before {
+  content: "";
+  background-color: white;
+  border-radius: 50%;
+  height: 1.5rem;
+  width: 1.5rem;
+  position: absolute;
+  top: 50%;
+  left: 0.25rem;
+  transform: translateY(-50%);
+  transition: transform 0.5s;
+}
+
+.header__input:checked::before {
+  transform: translate(100%, -50%);
+}
+
+.grid-cards {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.card {
+  background-color: white;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  max-width: 22rem;
+  margin-inline: auto;
+  width: 100%;
+}
+
+.card__features li {
+  border-top: 1px solid var(--gray-650);
+  text-align: center;
+  padding: 1rem;
+}
+
+.card__features li:last-child {
+  border-bottom: 1px solid var(--gray-650);
+}
+
+.card__title {
+  font-size: 1rem;
+}
+
+.card__prices {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.monthly-price,
+.annually-price {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 3.5rem;
+}
+
+.annually-price {
+  display: none;
+}
+
+.grid-cards.is-annually .monthly-price {
+  display: none;
+}
+
+.grid-cards.is-annually .annually-price {
+  display: flex;
+}
+
+.dollar-sign {
+  font-size: 1.5rem;
+}
+
+.card__features {
+  color: var(--gray-650);
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.card__link {
+  background-image: var(--linear-gradient);
+  border-radius: 0.25rem;
+  color: var(--blue-50);
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  font-size: 0.8rem;
+  padding: 1rem;
+  width: 100%;
+}
+
+.card__link:hover,
+.card__link:focus-visible {
+  background-color: white;
+  background-image: none;
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+  color: var(--color-primary);
+}
+
+.professional-card .card__title,
+.professional-card .card__prices,
+.professional-card .card__features {
+  color: var(--blue-50);
+}
+
+.professional-card {
+  background-image: var(--linear-gradient);
+}
+
+.professional-card .card__features li {
+  border-top: 1px solid var(--blue-50);
+}
+
+.professional-card .card__features li:last-child {
+  border-bottom: 1px solid var(--blue-50);
+}
+
+.professional-card .card__link {
+  background-image: none;
+  background-color: white;
+  color: var(--color-primary);
+}
+
+.professional-card .card__link:hover,
+.professional-card .card__link:focus-visible {
+  background-color: transparent;
+  color: white;
+  outline: 2px solid white;
+  outline-offset: -2px;
+}
+
+@media screen and (min-width: 70rem) {
+  body {
+    background-image: url(images/bg-top.svg), url(images/bg-bottom.svg);
+    background-position:
+      top right,
+      bottom left;
+    background-size: auto auto;
+  }
+
+  .main{
+    gap: 7rem;
+  }
+
+  .grid-cards {
+    flex-direction: row;
+    padding: 0;
+    gap: 0;
+    align-items: center;
+  }
+
+  .card {
+    max-width: 21.875rem;
+    margin-inline: 0;
+  }
+
+  .professional-card{
+    padding: 3rem 1rem;
+  }
+}
